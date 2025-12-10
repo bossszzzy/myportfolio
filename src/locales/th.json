@@ -1,0 +1,90 @@
+{
+  "header": {
+    "home": "หน้าแรก",
+    "port": "พอร์ตของฉัน",
+    "about": "เกี่ยวกับฉัน",
+    "work": "ผลงานของฉัน",
+    "contact": "ติดต่อฉัน"
+  },
+  "pageHeader": {
+    "hello": "สวัสดีครับ! ผม ณัชพล (บอส)",
+    "name": "ผมเป็น Fullstack Developer!"
+  },
+  "download": {
+    "desc": "ดาวน์โหลดเรซูเม่และพอร์ตโฟลิโอที่นี่",
+    "resume": "เรซูเม่",
+    "port": "พอร์ตโฟลิโอ"
+  },
+  "profile": {
+    "role": "Full-Stack Developer • JS/TS • React • Node • Prisma • MySQL • Socket.io",
+    "location": "Bangkok, Thailand",
+    "email": "natchapon.chol@gmail.com",
+    "github": "https://github.com/bossszzzy",
+    "linkedin": "https://www.linkedin.com/in/natchapon-cholwatthanatanakorn-84b81128b/",
+    "description": "นักพัฒนาเว็บไซต์ที่มีความเชี่ยวชาญทั้งด้าน Frontend และ Backend มีความมุ่งมั่นในการออกแบบและพัฒนาเว็บไซต์ รวมถึงระบบงานต่าง ๆ ที่ตอบโจทย์การใช้งานได้อย่างครบถ้วน โดยคำนึงถึงประสบการณ์ของผู้ใช้เป็นหลัก เพื่อให้ผู้ใช้งานสามารถเข้าถึงข้อมูล ฟีเจอร์ และบริการต่าง ๆ ได้อย่างสะดวก รวดเร็ว และมีประสิทธิภาพ"
+  },
+  "description": "มีพื้นฐานความรู้ด้านวิศวกรรมเครื่องกล (ระดับปริญญาโทและปริญญาตรี) และตัดสินใจย้ายสายงานมาด้านการพัฒนาซอฟต์แวร์ด้วยความหลงใหลอย่างแท้จริงในสายงานนี้ มีทักษะในการแก้ปัญหา การคิดเชิงวิเคราะห์ และการทำงานร่วมกับทีม ถึงแม้ว่าจะเป็นการเปลี่ยนสายงาน แต่มีความมุ่งมั่นและตั้งใจที่จะพัฒนาตัวเองอย่างต่อเนื่อง กำลังมองหาตำแหน่ง Software Developer / Fullstack Developer เพื่อใช้ความรู้ทางเทคนิค ความยืดหยุ่น และความทุ่มเทในสายงานพัฒนาซอฟต์แวร์",
+  "projects": [
+    {
+      "title": "SiamGuessr (GeoGuessr-style Thailand)",
+      "description": "Multiplayer street-view guessing game with Socket.io, JWT auth, Prisma ORM, and Mapillary imagery.",
+      "tags": [
+        "React",
+        "Node",
+        "Socket.io",
+        "Prisma",
+        "MySQL"
+      ],
+      "link": "https://example.com/siamguessr",
+      "repo": "https://github.com/your-github/siamguessr",
+      "image": "https://images.unsplash.com/photo-1526481280698-8fcc13fd8737?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "title": "Packaging CPS Dashboard",
+      "description": "Real-time production tracking dashboard for corrugated-box factory, with barcode/QR scanning and role-based access.",
+      "tags": [
+        "Next.js",
+        "Tailwind",
+        "REST",
+        "Chart"
+      ],
+      "link": "https://example.com/cps",
+      "repo": "https://github.com/your-github/cps-dashboard",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "title": "Community Services Toolkit",
+      "description": "Assignments helper: evidence templates, WHS checklists, and incident forms with export to PDF.",
+      "tags": [
+        "React",
+        "Vite",
+        "Tailwind"
+      ],
+      "link": "https://example.com/cs-toolkit",
+      "repo": "https://github.com/your-github/cs-toolkit",
+      "image": "https://images.unsplash.com/photo-1520975916090-3105956dac38?w=1200&q=80&auto=format&fit=crop"
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Sales Engineer → Software Developer",
+      "company": "Concentrate Printing Co., Ltd.",
+      "period": "2018 – Present",
+      "bullets": [
+        "Built internal CPS reporting and barcode flows (ISO 9001 context).",
+        "Automated invoice/label translation (TH/EN/ZH/Burmese).",
+        "Collaborated with cross-functional teams to reduce packaging costs."
+      ]
+    },
+    {
+      "role": "Full-Stack Projects (Freelance)",
+      "company": "Various",
+      "period": "2023 – 2025",
+      "bullets": [
+        "Delivered React/Node apps with MySQL & Prisma.",
+        "Designed socket-based multiplayer flows (rooms, rounds, guesses).",
+        "Deployed on Vercel/Render with CI on GitHub Actions."
+      ]
+    }
+  ]
+}

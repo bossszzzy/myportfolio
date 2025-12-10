@@ -1,0 +1,31 @@
+  {
+    "avatar": {
+      "avatar1": "https://res.cloudinary.com/natchapon/image/upload/v1760260377/7FA784C0-50A9-4860-8D30-F0D439F20108_ljkk0v.jpg",
+      "avatar2": "https://res.cloudinary.com/natchapon/image/upload/v1760260377/D0F2BEA1-E11D-4972-A7A3-4E0F71551842_da8cc9.jpg",
+      "avatar3": "https://res.cloudinary.com/natchapon/image/upload/v1760260376/F69FF6FB-0C68-4FA5-98CA-853B0FC82CBB_eckyyq.jpg"
+    },
+    "imgDescription": "Profileimage",
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Prisma",
+      "MySQL",
+      "Socket.io",
+      "JWT",
+      "TailwindCSS",
+      "Git & GitHub",
+      "Postman",
+      "Zustand",
+      "Axios",
+      "Fastify",
+      "Swagger",
+      "Docker"
+    ],
+    "info":[
+      "home: 53/192"
+    ]
+  }
